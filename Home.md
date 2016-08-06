@@ -1,1 +1,9 @@
-Welcome to the algo-kit wiki!
+Welcome to the AlgoKit wiki!
+
+## Collections
+* [Heaps](Heaps)
+  * Binary heaps,
+  * Quaternary heaps,
+  * d-ary heaps,
+  * Binomial heaps,
+  * Pairing heaps.
