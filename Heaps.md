@@ -1,3 +1,5 @@
+## Choice
+
 There is a number of various types of heaps. Which one should you choose? Many data structures are slower in practice than their theoretical complexities would suggest. For example Fibonacci heaps, due to large memory consumption per node and high constant factors on operations, are dominated by pairing heaps across the board — in particular for the `DecreaseKey` operation.
 
 The optimal choice of implementation is strongly input-dependent — as Larkin, Sen, and Tarjan show in *A Back-to-Basics Empirical Study of Priority Queues* (2014). They tested implicit d-ary heaps, pairing heaps, Fibonacci heaps, binomial heaps, explicit d-ary heaps, rank-pairing heaps, quake heaps, violation heaps, rank-relaxed weak heaps, and strict Fibonacci heaps.
