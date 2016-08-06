@@ -6,9 +6,9 @@ The optimal choice of implementation is strongly input-dependent — as Larkin, 
 
 AlgoKit features three types of heaps that appeared to be most efficient among those tested:
 
-* Implicit d-ary heaps (`ArrayHeap`),
-* Binomial heaps,
-* Pairing heaps.
+* **Implicit d-ary heaps** (`ArrayHeap`),
+* **Binomial heaps**,
+* **Pairing heaps**.
 
 For a relatively small number of elements, you would likely be interested in using implicit heaps, especially quaternary heaps (implicit 4-ary). In case of operating on larger heap sizes, amortized structures like binomial heaps and pairing heaps should perform better.
 
